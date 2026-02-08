@@ -1,0 +1,6 @@
+.env
+config.toml
+venv/
+__pycache__/
+*.egg-info/
+*.pyc

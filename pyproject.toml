@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obsidianlinkbot"
+version = "0.1.0"
+requires-python = ">= 3.9"
+dependencies = [
+    "pydantic",
+    "pydantic-settings",
+    "trafilatura",
+    "python-telegram-bot",
+    "tomli",
+]
+
+[project.scripts]
+obsidianlinkbot = "obsidianlinkbot.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

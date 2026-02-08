@@ -1,0 +1,5 @@
+[telegram]
+allowed_users = []  # add your Telegram user ID here, e.g. [123456789]
+
+[obsidian]
+vault_path = "/path/to/your/obsidian/vault/articles"
